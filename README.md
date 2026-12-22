@@ -498,7 +498,7 @@ Usé IA durante todo el proyecto, como permite la prueba. El código fue generad
 
 ### Mejoras futuras
 
-- `Dockerfile` y `docker-compose.yml` (DEP-05), y CI con GitHub Actions para pruebas, lint y `pip-audit`/`npm audit` en cada push (DEP-06).
+- `Dockerfile` y `docker-compose.yml` (DEP-05), y sumar `pip-audit`/`npm audit` al CI de GitHub Actions, que ya corre las pruebas, el lint y el build en cada push (DEP-06).
 - Caché con TTL corto y reintentos con *backoff* hacia Wialon.
 - Límite de intentos en Redis, con la IP real leída de `X-Forwarded-For` de un proxy confiable.
 - Bonus de la prueba: geocercas en el mapa y notificaciones en tiempo real.

@@ -1,5 +1,7 @@
 # Navexa
 
+[![CI](https://github.com/hankcas/Navexa/actions/workflows/ci.yml/badge.svg)](https://github.com/hankcas/Navexa/actions/workflows/ci.yml)
+
 Plataforma web de **monitoreo de flotas** conectada a la API de rastreo **Wialon**: mapa en vivo, dashboard, gestión de conductores y pasajeros, historial de recorridos con reproducción, exportación a CSV y auditoría, con control de acceso por roles.
 
 Prueba técnica para **Ingeniero Fullstack Junior (enfoque front-end)** de GPS Control.
